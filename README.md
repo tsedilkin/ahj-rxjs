@@ -16,7 +16,7 @@
 - Ошибки запроса (сервер недоступен / не 200) обрабатываются как отсутствие новых сообщений
 - Сборка Webpack + деплой frontend на GitHub Pages через GitHub Actions
 
-Задачи со звёздочкой (Posts with comments, Project Management Dashboard) не реализованы.
+Только обязательная задача Polling; остальное из ДЗ не делалось.
 
 ## Структура
 
@@ -41,7 +41,7 @@ npm start
 # GET /messages/unread
 ```
 
-### Деплой backend (по желанию, ★ в ТЗ)
+### Деплой backend (чтобы Pages работал без localhost)
 
 Можно выложить на [Render](https://render.com/) или [Vercel](https://vercel.com/):
 
