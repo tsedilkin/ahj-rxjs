@@ -1,0 +1,138 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1a1a1a;
+  background:
+    linear-gradient(180deg, #f7f8fa 0%, #eef1f5 100%);
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.backend-bar {
+  margin-bottom: 20px;
+  padding: 14px 16px;
+  border: 1px solid #c9d0d8;
+  background: #fff8e8;
+}
+
+.backend-bar__text {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.backend-bar__form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-end;
+}
+
+.backend-bar__label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 240px;
+  font-size: 13px;
+}
+
+.backend-bar__input {
+  padding: 8px 10px;
+  border: 1px solid #9aa3ad;
+  font: inherit;
+}
+
+.backend-bar__btn {
+  padding: 8px 14px;
+  border: 1px solid #333;
+  background: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+.backend-bar__btn:hover {
+  background: #f0f0f0;
+}
+
+.inbox__title {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.inbox__table-wrap {
+  border: 1px solid #111;
+  background: #fff;
+  overflow: hidden;
+}
+
+.inbox__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.inbox__row {
+  border-bottom: 1px solid #ddd;
+}
+
+.inbox__row:last-child {
+  border-bottom: none;
+}
+
+.inbox__from,
+.inbox__subject,
+.inbox__received {
+  padding: 12px 14px;
+  font-size: 14px;
+  vertical-align: middle;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.inbox__from {
+  width: 28%;
+  text-align: left;
+}
+
+.inbox__subject {
+  width: 44%;
+  text-align: left;
+}
+
+.inbox__received {
+  width: 28%;
+  text-align: right;
+  color: #333;
+}
+
+.inbox__hint {
+  margin: 12px 0 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+@media (max-width: 560px) {
+  .inbox__from,
+  .inbox__subject,
+  .inbox__received {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+}
