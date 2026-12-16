@@ -1,6 +1,6 @@
 import { interval, of } from 'rxjs';
 import { ajax } from 'rxjs/ajax';
-import { catchError, map, startWith, switchMap } from 'rxjs/operators';
+import { catchError, exhaustMap, map, startWith } from 'rxjs/operators';
 import { formatReceived, truncateSubject } from './format';
 
 const POLL_MS = 5000;
@@ -35,7 +35,7 @@ export default class PollingWidget {
     this.subscription = interval(POLL_MS)
       .pipe(
         startWith(0),
-        switchMap(() => {
+        exhaustMap(() => {
           const url = `${this.getHost()}/messages/unread`;
           return ajax.getJSON(url).pipe(
             map((response) => (response && Array.isArray(response.messages) ? response.messages : [])),
